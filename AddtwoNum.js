@@ -6,3 +6,4 @@ AddtwoNUM(12, 7);
 
 AddtwoNUM(9, 10)
 
+AddtwoNUM(9, 18)
