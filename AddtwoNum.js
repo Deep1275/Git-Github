@@ -8,8 +8,8 @@ function Sub(num1 , num2){
 }
 
 function mul(num1 , num2){
-   
-    return num1 * num2;
+    if(a > 0 || b > 0 )  
+        return num1 * num2;
 }
 
 AddtwoNUM(12, 7);
